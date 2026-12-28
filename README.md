@@ -1,10 +1,21 @@
 # Crypto DCA Backtester
 
-[🇷🇺 Русская версия (README_RU.md)](README_RU.md) · [Download Latest Release](https://github.com/CryptoTradeLab/crypto-dca-backtester/releases/latest) · [Issues](../../issues) · [Discussions](../../discussions)
+[🇷🇺 Русская версия (README_RU.md)](README_RU.md) · [Download Latest Release](https://github.com/CryptoTradeLab/crypto-dca-backtester/releases/latest) · [YouTube Video](https://youtu.be/dnqibJHUm_c) · [Issues](../../issues) · [Discussions](../../discussions)
 
 A free desktop backtester for **DCA (Dollar-Cost Averaging)** trading strategies on **Bybit** and **Binance USDT-M** perpetual futures historical data. Built with **Rust + Tauri v2 + Svelte 5**.
 
 > **Status:** `v0.1.0 — Public Beta` (Windows x64 portable build, no installation required).
+
+---
+
+## Screenshots
+
+### Parameter Optimizer (`DCA` / `DCA + Filters`)
+![Parameter Optimizer](docs/screenshots/optimizer.png)
+
+### Multi-Ticker Scanner — Market Filter & Parameters
+![Multi-Ticker Market Filter](docs/screenshots/multi_market.png)
+![Multi-Ticker Parameters](docs/screenshots/multi_parameters.png)
 
 ---
 

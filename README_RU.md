@@ -1,10 +1,21 @@
 # Crypto DCA Backtester
 
-[🇬🇧 English version (README.md)](README.md) · [Скачать последний релиз](https://github.com/CryptoTradeLab/crypto-dca-backtester/releases/latest) · [Issues](../../issues) · [Discussions](../../discussions)
+[🇬🇧 English version (README.md)](README.md) · [Скачать последний релиз](https://github.com/CryptoTradeLab/crypto-dca-backtester/releases/latest) · [Видео на YouTube](https://youtu.be/dnqibJHUm_c) · [Issues](../../issues) · [Discussions](../../discussions)
 
 Бесплатный десктопный бэктестер **DCA-стратегий (Dollar-Cost Averaging)** на исторических данных бессрочных фьючерсов **Bybit** и **Binance USDT-M**. Написан на **Rust + Tauri v2 + Svelte 5**.
 
 > **Статус:** `v0.1.0 — Public Beta` (портативная сборка для Windows x64, установка не требуется).
+
+---
+
+## Скриншоты
+
+### Оптимизатор параметров (`DCA` / `DCA + Filters`)
+![Оптимизатор параметров](docs/screenshots/optimizer.png)
+
+### Сканер вселенной тикеров (Multi) — Фильтр рынка и параметры
+![Multi — Фильтр рынка](docs/screenshots/multi_market.png)
+![Multi — Параметры](docs/screenshots/multi_parameters.png)
 
 ---
 
