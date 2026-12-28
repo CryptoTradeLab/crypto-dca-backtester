@@ -16,8 +16,8 @@ A free desktop backtester for **DCA (Dollar-Cost Averaging)** trading strategies
 ### Parameter Optimizer (`DCA` / `DCA + Filters`)
 ![Parameter Optimizer](docs/screenshots/optimizer.png)
 
-### Multi-Ticker Scanner (Parameters)
-![Multi-Ticker Parameters](docs/screenshots/multi_parameters.png)
+### Multi-Ticker Scanner (Market Filter)
+![Multi-Ticker Market Filter](docs/screenshots/multi_market.png)
 
 ---
 
@@ -37,6 +37,7 @@ A free desktop backtester for **DCA (Dollar-Cost Averaging)** trading strategies
   - Saves optimization history and lets you load any result directly into the main backtest view.
 - **Universe (Multi-Ticker) Scanner**
   - Run DCA backtests and parameter sweeps across an entire universe of tickers at once.
+  - Filter coins by **trading volume** (Min/Max 30d median volume in USDT) and by **CoinGecko market cap rank** (Top-N).
 - **Interactive Analytics**
   - Candlestick chart with entry/SO/TP trade markers and ruler tool.
   - Equity, Drawdown, and Exposure charts plus full trade-by-trade table.
