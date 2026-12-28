@@ -10,8 +10,8 @@
 
 ## Скриншоты
 
-### Главный экран бэктеста (`HYPEUSDT`, 1 месяц на демо-данных)
-![Главный экран бэктеста](docs/screenshots/backtest.png)
+### Главный экран бэктеста
+![Главный экран бэктеста](docs/screenshots/backtest.jpg)
 
 ### Оптимизатор параметров (`DCA` / `DCA + Filters`)
 ![Оптимизатор параметров](docs/screenshots/optimizer.png)
