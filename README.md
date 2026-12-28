@@ -1,8 +1,8 @@
-# Crypto DCA Backtester
+# CryptoStratLab
 
 [🇷🇺 Русская версия (README_RU.md)](README_RU.md) · [Download Latest Release](https://github.com/CryptoTradeLab/crypto-dca-backtester/releases/latest) · [YouTube Video](https://youtu.be/dnqibJHUm_c) · [Issues](../../issues) · [Discussions](../../discussions)
 
-A free desktop backtester for **DCA (Dollar-Cost Averaging)** trading strategies on **Bybit** and **Binance USDT-M** perpetual futures historical data. Built with **Rust + Tauri v2 + Svelte 5**.
+**CryptoStratLab** is a free desktop strategy backtester for **Bybit** and **Binance USDT-M** perpetual futures historical data (starting with **DCA** strategies). Built with **Rust + Tauri v2 + Svelte 5**.
 
 > **Status:** `v0.1.0 — Public Beta` (Windows x64 portable build, no installation required).
 

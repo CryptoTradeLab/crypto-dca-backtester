@@ -274,13 +274,6 @@
         <span>Top-N (CoinGecko rank, 0 = all)</span>
         <input type="number" class="input" bind:value={top_n} min="0" max="1000" step="1" disabled={running} />
       </label>
-      <label class="field">
-        <span>Copy trading</span>
-        <select class="select-input" bind:value={mode} disabled={running}>
-          <option value="standard">Standard (all)</option>
-          {#if getExchange() === 'bybit'}<option value="copy">Copy-trading only</option>{/if}
-        </select>
-      </label>
       <button
         type="button"
         class="refresh-btn"

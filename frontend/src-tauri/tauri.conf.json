@@ -11,7 +11,7 @@
   "app": {
     "windows": [
       {
-        "title": "Quantis Lab — Backtesting Engine",
+        "title": "CryptoStratLab — Backtesting Engine",
         "width": 1280,
         "height": 800,
         "minWidth": 1024,

@@ -1,8 +1,8 @@
-# Crypto DCA Backtester
+# CryptoStratLab
 
 [🇬🇧 English version (README.md)](README.md) · [Скачать последний релиз](https://github.com/CryptoTradeLab/crypto-dca-backtester/releases/latest) · [Видео на YouTube](https://youtu.be/dnqibJHUm_c) · [Issues](../../issues) · [Discussions](../../discussions)
 
-Бесплатный десктопный бэктестер **DCA-стратегий (Dollar-Cost Averaging)** на исторических данных бессрочных фьючерсов **Bybit** и **Binance USDT-M**. Написан на **Rust + Tauri v2 + Svelte 5**.
+**CryptoStratLab** — бесплатный десктопный бэктестер торговых стратегий на исторических данных бессрочных фьючерсов **Bybit** и **Binance USDT-M** (на старте — **DCA**-стратегии). Написан на **Rust + Tauri v2 + Svelte 5**.
 
 > **Статус:** `v0.1.0 — Public Beta` (портативная сборка для Windows x64, установка не требуется).
 

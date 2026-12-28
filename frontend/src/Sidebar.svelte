@@ -53,9 +53,9 @@
 <aside class="sidebar-slot">
   <div class="brand">
 
-    <div class="brand-mark">Q</div>
+    <img src="/logo.png" alt="CryptoStratLab" class="brand-logo" />
     <div class="brand-text">
-      <div class="brand-name">Quantis Lab</div>
+      <div class="brand-name">CryptoStratLab</div>
       <div class="brand-sub">Backtesting Engine</div>
     </div>
   </div>
@@ -114,18 +114,11 @@
     margin-bottom: 12px;
   }
 
-  .brand-mark {
-    width: 30px;
-    height: 30px;
+  .brand-logo {
+    width: 32px;
+    height: 32px;
     border-radius: var(--c-radius-sm);
-    background: var(--c-accent);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--c-accent-ink);
-    font-family: var(--c-font-disp);
-    font-weight: 700;
-    font-size: 13px;
+    object-fit: contain;
     flex: 0 0 auto;
   }
 
