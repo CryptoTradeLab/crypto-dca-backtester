@@ -10,11 +10,13 @@
 
 ## Скриншоты
 
+### Главный экран бэктеста (`HYPEUSDT`, 1 месяц на демо-данных)
+![Главный экран бэктеста](docs/screenshots/backtest.png)
+
 ### Оптимизатор параметров (`DCA` / `DCA + Filters`)
 ![Оптимизатор параметров](docs/screenshots/optimizer.png)
 
-### Сканер вселенной тикеров (Multi) — Фильтр рынка и параметры
-![Multi — Фильтр рынка](docs/screenshots/multi_market.png)
+### Сканер вселенной тикеров (Multi — Параметры)
 ![Multi — Параметры](docs/screenshots/multi_parameters.png)
 
 ---

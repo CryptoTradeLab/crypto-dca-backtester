@@ -10,11 +10,13 @@ A free desktop backtester for **DCA (Dollar-Cost Averaging)** trading strategies
 
 ## Screenshots
 
+### Main Backtest View (`HYPEUSDT`, 1 Month Demo Data)
+![Main Backtest View](docs/screenshots/backtest.png)
+
 ### Parameter Optimizer (`DCA` / `DCA + Filters`)
 ![Parameter Optimizer](docs/screenshots/optimizer.png)
 
-### Multi-Ticker Scanner — Market Filter & Parameters
-![Multi-Ticker Market Filter](docs/screenshots/multi_market.png)
+### Multi-Ticker Scanner (Parameters)
 ![Multi-Ticker Parameters](docs/screenshots/multi_parameters.png)
 
 ---
