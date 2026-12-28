@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions & Ideas (Discussions)
+    url: https://github.com/CryptoTradeLab/crypto-dca-backtester/discussions
+    about: Ask questions, share backtest results, or discuss strategy ideas.

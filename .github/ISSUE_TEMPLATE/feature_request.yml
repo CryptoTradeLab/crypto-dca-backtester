@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a new feature, indicator filter, or improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or use case does this solve?
+      description: Describe what you are trying to test or analyze.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should this work in the UI or backtesting engine?
+    validations:
+      required: true

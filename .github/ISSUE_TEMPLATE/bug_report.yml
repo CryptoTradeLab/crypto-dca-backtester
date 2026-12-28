@@ -1,0 +1,49 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in Crypto DCA Backtester
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill in the details below.
+        **Never attach API keys, passwords, or private data.**
+  - type: input
+    id: version
+    attributes:
+      label: Application Version
+      description: Version shown in the release or README (e.g. v0.1.0)
+      placeholder: "v0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Windows Version
+      description: e.g. Windows 10 22H2, Windows 11 23H2
+      placeholder: "Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: What did you do before the issue occurred?
+      placeholder: |
+        1. Open Backtest / Optimizer / Multi tab...
+        2. Set parameters...
+        3. Click Run...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs Actual Behavior
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or Logs (optional)
+      description: Attach screenshots or relevant lines from `logs/backtester.log` (without any personal paths or secrets).
