@@ -1,0 +1,80 @@
+/* ui-field.css — grouped params, labels, inputs, chips. */
+
+/* Grouped parameter section inside a sidebar form. */
+.group-body {
+  background: var(--c-panel-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius-lg);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.group-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--c-font-disp);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--c-ink-faint);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+}
+.group-label::before {
+  content: "";
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--c-accent); display: inline-block;
+}
+
+/* Single field. */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field label { font-size: 11px; color: var(--c-ink-soft); font-weight: 500; }
+
+.field input,
+.field select,
+.input {
+  font-family: var(--c-font-mono);
+  font-size: 12.5px;
+  color: var(--c-ink);
+  background: var(--c-panel-2);
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius);
+  padding: 9px 11px;
+  outline: none;
+  transition: border-color .15s, box-shadow .15s;
+  width: 100%;
+}
+.field input:focus,
+.field select:focus,
+.input:focus {
+  border-color: var(--c-accent);
+  box-shadow: 0 0 0 3px var(--c-accent-soft);
+}
+
+/* Removable chip. */
+.chip-removable {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--c-font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--c-ink-soft);
+  background: var(--c-panel-2);
+  border: 1px solid var(--c-border);
+  border-radius: 20px;
+  padding: 6px 8px 6px 13px;
+}
+.chip-removable .x {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: var(--c-border-soft);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 10px; color: var(--c-ink-soft); cursor: pointer; transition: all .12s;
+}
+.chip-removable .x:hover { background: var(--c-neg); color: #fff; }

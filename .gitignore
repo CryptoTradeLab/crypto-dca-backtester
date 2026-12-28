@@ -1,0 +1,30 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+
+# Tauri build artifacts
+frontend/src-tauri/target/
+frontend/src-tauri/WixTools/
+
+# Local data, caches, logs, and secrets
+data/
+logs/
+*.log
+*.parquet
+*.db
+*.sqlite
+*.csv
+*API_KEY*
+*.env
+.env*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

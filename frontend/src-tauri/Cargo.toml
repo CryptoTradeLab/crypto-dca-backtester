@@ -1,0 +1,35 @@
+[package]
+name = "backtester-app"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "backtester-app"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# Ядро бэктестера
+backtester-core = { path = "../../core" }
+
+# Tauri
+tauri = { version = "2", features = [] }
+
+# Логгер — инициализируется в main.rs
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Сериализация (для Tauri команд)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true        # уменьшает размер exe на Windows
+
+[profile.dev]
+opt-level = 0       # быстрая пересборка в dev-режиме

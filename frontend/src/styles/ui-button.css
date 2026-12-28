@@ -1,0 +1,52 @@
+/* ui-button.css — shared buttons (run / solid / ghost). */
+
+.btn {
+  font-family: var(--c-font-disp);
+  font-weight: 600;
+  font-size: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid var(--c-border);
+  background: var(--c-panel-2);
+  color: var(--c-ink-soft);
+  padding: 9px 16px;
+  transition: all .12s;
+}
+.btn:hover { background: var(--c-accent-soft); color: var(--c-accent); border-color: var(--c-accent); }
+
+/* Solid accent button (e.g. Run). */
+.btn-accent {
+  font-family: var(--c-font-disp);
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: .01em;
+  color: var(--c-accent-ink);
+  background: var(--c-accent);
+  border: none;
+  border-radius: 11px;
+  padding: 12px 20px;
+  cursor: pointer;
+  height: 42px;
+  box-shadow: 0 10px 24px -8px var(--c-accent-soft), 0 0 0 1px rgba(0,0,0,.05) inset;
+  transition: transform .15s cubic-bezier(.4,0,.2,1), filter .15s cubic-bezier(.4,0,.2,1);
+}
+.btn-accent:hover { transform: translateY(-1px); filter: brightness(1.06); }
+.btn-accent:active { transform: translateY(0); }
+.btn-accent:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+
+/* Outline ghost button. */
+.btn-ghost {
+  font-family: var(--c-font-disp);
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--c-ink-soft);
+  background: var(--c-panel);
+  border: 1px solid var(--c-border);
+  border-radius: 8px;
+  padding: 8px 13px;
+  cursor: pointer;
+  transition: all .12s;
+  white-space: nowrap;
+}
+.btn-ghost:hover { background: var(--c-panel-2); border-color: var(--c-ink-faint); color: var(--c-ink); }
+.btn-ghost.accent:hover { border-color: var(--c-accent); color: var(--c-accent); background: var(--c-accent-soft); }

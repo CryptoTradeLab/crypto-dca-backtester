@@ -1,0 +1,12 @@
+/* ui-badge.css — position/side badges. */
+
+.badge {
+  font-family: var(--c-font-disp);
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.badge.pos   { background: var(--c-pos-soft); color: var(--c-pos); }
+.badge.neg   { background: var(--c-neg-soft); color: var(--c-neg); }
+.badge.accent{ background: var(--c-accent-soft); color: var(--c-accent); }

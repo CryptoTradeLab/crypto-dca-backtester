@@ -1,0 +1,59 @@
+/* base.css — reset, body typography, app shell grid, reticle. */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #app { height: 100%; overflow: hidden; }
+
+body {
+  font-family: var(--c-font-body);
+  font-size: 13.5px;
+  color: var(--c-ink);
+  background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color .25s cubic-bezier(.4,0,.2,1), color .25s cubic-bezier(.4,0,.2,1);
+}
+
+/* App shell: fixed-width sidebar + fluid main column. */
+.app-shell {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) 1fr;
+  height: 100vh;
+  background-color: var(--c-bg);
+  background-image:
+    linear-gradient(var(--c-border-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--c-border-soft) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+.app-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--c-border); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: var(--c-ink-faint); }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* Reticle corner signature. Add class "reticle" to a card; "accent-ret"
+   for the accent-colored variant. Inner spans .rc-tr / .rc-bl optional. */
+.reticle { position: relative; }
+.reticle::before, .reticle::after,
+.reticle .rc-tr, .reticle .rc-bl {
+  content: ""; position: absolute;
+  width: var(--reticle-size); height: var(--reticle-size);
+  border-color: var(--reticle-color); opacity: var(--reticle-opacity);
+}
+.reticle::before { top: -1px; left: -1px; border-top: 1.5px solid; border-left: 1.5px solid; }
+.reticle::after  { bottom: -1px; right: -1px; border-bottom: 1.5px solid; border-right: 1.5px solid; }
+.reticle .rc-tr  { top: -1px; right: -1px; border-top: 1.5px solid; border-right: 1.5px solid; }
+.reticle .rc-bl  { bottom: -1px; left: -1px; border-bottom: 1.5px solid; border-left: 1.5px solid; }
+.reticle.accent-ret::before, .reticle.accent-ret::after,
+.reticle.accent-ret .rc-tr, .reticle.accent-ret .rc-bl {
+  border-color: var(--c-accent); opacity: 1;
+}

@@ -1,0 +1,13 @@
+{
+  "fills": [
+    { "timestamp_ms": 0, "side": "Buy", "price": 50.0, "qty": 200.0, "commission": 0.0 },
+    { "timestamp_ms": 60000, "side": "Buy", "price": 49.5, "qty": 130.0, "commission": 0.064 },
+    { "timestamp_ms": 120000, "side": "Buy", "price": 49.0, "qty": 169.0, "commission": 0.083 }
+  ],
+  "liquidation": {
+    "timestamp_ms": 180000,
+    "price": 45.26
+  },
+  "funding": [],
+  "total_realized_pnl": -1000.0
+}

@@ -1,0 +1,45 @@
+/* ui-table.css — shared data tables (settings, results). */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--c-font-mono);
+}
+.data-table th {
+  position: sticky; top: 0;
+  background: var(--c-panel);
+  z-index: 2;
+  text-align: left;
+  font-family: var(--c-font-disp);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--c-ink-faint);
+  font-weight: 600;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--c-border);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+.data-table th:hover { color: var(--c-ink-soft); }
+.data-table th.sorted { color: var(--c-accent); }
+.data-table td {
+  font-family: var(--c-font-mono);
+  font-size: 12px;
+  color: var(--c-ink);
+  padding: 9px 16px;
+  border-bottom: 1px solid var(--c-border-soft);
+  white-space: nowrap;
+}
+.data-table tr:hover td { background: var(--c-panel-2); }
+.data-table tr.selected td,
+.data-table tr.selected:hover td { background: var(--c-accent-soft); }
+.data-table tr.selected td:first-child { box-shadow: inset 3px 0 0 var(--c-accent); }
+.data-table td.dim { color: var(--c-ink-faint); }
+
+/* Status dots. */
+.status-dot { width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto; display: inline-block; }
+.status-dot.fresh { background: var(--c-pos); }
+.status-dot.stale { background: var(--c-warn); }
+.status-dot.old   { background: var(--c-neg); }
